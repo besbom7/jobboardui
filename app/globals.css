@@ -1,26 +1,207 @@
-@import "tailwindcss";
-
 :root {
   --background: #ffffff;
   --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar-custom {
+  background-color: #1a56a0;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #1e3c6e, #2e74b5);
+}
+
+.btn-custom-search {
+  background: #e07b20;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-custom-search:hover {
+  background: #e07a20bc;
+  color: #fff;
+}
+
+.job-card {
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border-radius: 0.5rem;
+}
+
+.job-card:hover {
+  transition: 0.3s;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, .1) !important;
+}
+
+.m-card-dept {
+  font-size: 0.7rem;
+  background: #eef4fc;
+  color: #2e74b5;
+  border-radius: 4px;
+  padding: 2px 7px;
+  font-weight: 600;
+}
+
+.m-card-type {
+  font-size: 0.7rem;
+  background: #edfaf3;
+  color: #27ae60;
+  border-radius: 4px;
+  padding: 2px 7px;
+}
+
+.m-card-location {
+  font-size: 0.7rem;
+  background: #fff3e0;
+  color: #e07b20;
+  border-radius: 4px;
+  padding: 2px 7px;
+}
+
+.m-card-salary {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #1a56a0;
+}
+
+.m-popup-section h4 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #1a56a0;
+  margin-bottom: 5px;
+}
+
+.m-popup-section p {
+  font-size: 0.9rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+.m-popup-section ul {
+  font-size: 0.9rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+.mobile-large {
+  font-size: 1.25rem;
+}
+
+.m-apply-btn {
+  display: block;
+  width: 100%;
+  background: #1a56a0;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  margin-top: 4px;
+}
+
+.m-popup-header {
+  background: #1a56a0;
+  color: #fff;
+  padding: 14px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.m-popup-close {
+  background: rgba(255, 255, 255, .2);
+  border: none;
+  color: #fff;
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.h-title {
+  color: #1a56a0;
+}
+
+/* Top progress bar */
+.progress-bar-top {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  z-index: 9999;
+  background: transparent;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: #e07b20;
+  transition: width 0.2s ease;
+  box-shadow: 0 0 8px rgba(224, 123, 32, 0.6);
+}
+
+@media screen and (max-width: 576px) {
+  .hero-section {
+    background: transparent;
+  }
+
+  .mobile-large {
+    font-size: 0.9rem;
+  }
+
+  .custom-from-input {
+    border-radius: var(--bs-border-radius) !important;
+  }
+
+  .job-card {
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  .job-card:hover {
+    box-shadow: none !important;
+  }
+
+  .m-card-salary {
+    color: #e07b20;
+    background: #fff3e0;
+    border-radius: 4px;
+    padding: 2px 7px;
+    font-size: .7rem;
+    font-weight: normal;
+  }
+
+  .m-card-dept {
+    font-weight: normal
+  }
+}
+
+/* Job Detail Page */
+.job-detail-banner {
+  background: linear-gradient(135deg, #1e3c6e, #2e74b5);
+  padding: 2rem 0;
+}
+
+.job-detail-sidebar {
+  position: sticky;
+  top: 1rem;
+}
+
+.m-apply-btn:hover {
+  background: #144a8a;
 }
